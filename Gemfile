@@ -19,8 +19,8 @@ group :development, :test do
   gem 'rspec', '~> 3.13'
   gem 'rspec-sleeping_king_studios', '~> 2.8', '>= 2.8.3'
 
-  gem 'rubocop',       '~> 1.91'
-  gem 'rubocop-rspec', '~> 3.10'
+  gem 'rubocop',       '~> 1.93'
+  gem 'rubocop-rspec', '~> 3.11'
 
   gem 'simplecov', '~> 0.22'
 end
