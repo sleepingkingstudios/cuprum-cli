@@ -14,7 +14,7 @@ module Cuprum::Cli::RSpec::Deferred::Ci
         let(:properties) { super().merge(custom_property: 'custom value') }
         let(:symbols)    { %i[custom_property] }
         let(:block) do
-          lambda do
+          lambda do |*|
             private def item_name = 'trial'
           end
         end
