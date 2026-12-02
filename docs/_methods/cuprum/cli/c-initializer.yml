@@ -12,3 +12,4 @@ returns:
   type:
   - name: SleepingKingStudios::Tools::Toolbox::Initializer
 version: "*"
+checksum: "+OW779aXJyR+8Eniy3ZW9Q=="

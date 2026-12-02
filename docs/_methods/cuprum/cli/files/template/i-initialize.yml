@@ -1,0 +1,19 @@
+---
+name: Cuprum::Cli::Files::Template#initialize
+parent_path: cuprum/cli/files/template
+signature: 'initialize(engine: nil, **)'
+slug: initialize
+constructor: true
+data_path: cuprum/cli/files/template/i-initialize
+params:
+- description: the engine used to generate the template contents.
+  name: engine
+  type:
+  - name: Symbol
+  default: nil
+returns:
+- description: a new instance of Template
+  type:
+  - name: Template
+version: "*"
+checksum: STS1CqcsQ7SQoRF3bKfosA==

@@ -7,3 +7,4 @@ constructor: false
 data_path: cuprum/cli/metadata/class-methods/i-abstract
 short_description: Marks the command as abstract.
 version: "*"
+checksum: 9xiMmRLlYx55kIM2C+paKA==

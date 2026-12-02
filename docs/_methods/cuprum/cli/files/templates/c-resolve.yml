@@ -19,6 +19,7 @@ params:
   name: maybe_template
   type:
   - name: Cuprum::Cli::Files::Template
+    path: cuprum/cli/files/template
   - name: String
 raises:
 - description: ''
@@ -28,5 +29,7 @@ returns:
 - description: the generated template.
   type:
   - name: Cuprum::Cli::Files::Template
+    path: cuprum/cli/files/template
 short_description: Converts a raw input string to a template object.
 version: "*"
+checksum: bbgGZ0RwAwDTgG/CZoHAJA==

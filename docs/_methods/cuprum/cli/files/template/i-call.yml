@@ -1,0 +1,37 @@
+---
+name: Cuprum::Cli::Files::Template#call
+parent_path: cuprum/cli/files/template
+signature: call(*args, **kwargs, &)
+slug: call
+constructor: false
+data_path: cuprum/cli/files/template/i-call
+description: |-
+  This method returns a Cuprum::Result, which contains either the rendered
+  template (as result.value) or the error that prevented the template from
+  being rendered (as result.error, an instance of Cuprum::Error).
+metadata:
+  examples:
+  - name: Successfully rendering a template.
+    text: |-
+      result = template.call(person: 'starfighter')
+
+      result.success?
+      #=> true
+      result.value
+      #=> "Greetings, starfighter!"
+  - name: Failure to render a template.
+    text: |-
+      result = template.call(person: 'frenemy')
+
+      result.success?
+      #=> false
+      result.error.message
+      #=> "unable to greet contact 'frenemy' - contact is blocked"
+  see:
+  - label: Cuprum::Processing#call
+    path:
+    text:
+    type: reference
+short_description: Renders the template.
+version: "*"
+checksum: zNZ8qKviIogtrAQAKzo+vQ==

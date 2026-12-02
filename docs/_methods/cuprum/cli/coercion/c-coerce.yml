@@ -20,3 +20,4 @@ returns:
   - name: String
 short_description: Converts the value to a predicted type based on the value format.
 version: "*"
+checksum: znEiWAN12mK+v59A45PMNw==

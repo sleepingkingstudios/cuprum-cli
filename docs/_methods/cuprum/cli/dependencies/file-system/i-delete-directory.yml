@@ -34,3 +34,4 @@ returns:
   - name: String
 short_description: Removes the directory at the requested path.
 version: "*"
+checksum: J48x7O3sjV5A8KV8UFrZMA==

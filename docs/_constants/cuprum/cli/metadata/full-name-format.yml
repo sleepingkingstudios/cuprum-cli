@@ -6,3 +6,4 @@ short_description: Format used to validate command names.
 value: "/\\A[a-z_]+(:[a-z_]+)*\\z/"
 data_path: cuprum/cli/metadata/full-name-format
 version: "*"
+checksum: B7WWxwPk/SOBZ7xd+FZkjw==

@@ -30,3 +30,4 @@ returns:
   - name: nil
 short_description: Prints a message to the error stream.
 version: "*"
+checksum: vhVg65tmiLKF6VFDHGBuxg==

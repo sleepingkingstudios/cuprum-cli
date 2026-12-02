@@ -22,3 +22,4 @@ returns:
   - name: self
 short_description: Sets the description for the command.
 version: "*"
+checksum: v8Zq2O7Zn9wKdXlGsxMQ4Q==

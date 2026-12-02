@@ -18,3 +18,4 @@ returns:
   - name: String
 short_description: The short name for the command.
 version: "*"
+checksum: 0W+dF6MaT+qwVjCgZdkBgw==

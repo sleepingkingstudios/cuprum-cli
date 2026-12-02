@@ -24,3 +24,4 @@ returns:
   - name: String
 short_description: Wraps the text in an ANSI color escape code.
 version: "*"
+checksum: vmAuIR0ySrapO669W6r8zQ==

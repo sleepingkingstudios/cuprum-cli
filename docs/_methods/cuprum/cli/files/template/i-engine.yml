@@ -1,0 +1,19 @@
+---
+name: Cuprum::Cli::Files::Template#engine
+parent_path: cuprum/cli/files/template
+signature: engine
+slug: engine
+constructor: false
+data_path: cuprum/cli/files/template/i-engine
+metadata:
+  see:
+  - label: Cuprum::Cli::Files::Engines
+    path: cuprum/cli/files/engines
+    text:
+    type: reference
+returns:
+- description: the name of the engine used to render the template.
+  type:
+  - name: String
+version: "*"
+checksum: 6ErEduLj8lifhEO3+mbTcQ==

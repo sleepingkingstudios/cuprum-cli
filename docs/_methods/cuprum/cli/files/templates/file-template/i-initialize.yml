@@ -1,0 +1,31 @@
+---
+name: Cuprum::Cli::Files::Templates::FileTemplate#initialize
+parent_path: cuprum/cli/files/templates/file-template
+signature: 'initialize(file_path:, engine: nil, file_system: nil, **)'
+slug: initialize
+constructor: true
+data_path: cuprum/cli/files/templates/file-template/i-initialize
+overloads:
+- name: Cuprum::Cli::Files::Templates::FileTemplate#initialize
+  parent_path: cuprum/cli/files/templates/file-template
+  signature: 'initialize(file_path:, engine: nil)'
+  slug: initialize
+  constructor: true
+  params:
+  - description: |-
+      the engine used to generate the template
+      contents.
+    name: engine
+    type:
+    - name: Symbol
+    default: nil
+  - description: the path to the template file.
+    name: file_path
+    type:
+    - name: String
+returns:
+- description: a new instance of FileTemplate
+  type:
+  - name: FileTemplate
+version: "*"
+checksum: 9FcxZRNWzbdzjCP9xNLg9w==

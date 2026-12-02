@@ -35,3 +35,4 @@ raises:
   - name: Cuprum::Cli::Arguments::InvalidArgumentError
     path: cuprum/cli/arguments/invalid-argument-error
 version: "*"
+checksum: sYVjI9WPmWA6lMKtrZcbhQ==

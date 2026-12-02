@@ -29,3 +29,4 @@ returns:
       - name: Object
 short_description: Parses the given argument inputs into arguments and options.
 version: "*"
+checksum: a3INytMCCTGLU3Pl0IdFoQ==

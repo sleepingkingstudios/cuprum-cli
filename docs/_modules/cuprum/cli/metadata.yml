@@ -22,3 +22,4 @@ extended_modules:
 - name: SleepingKingStudios::Tools::Toolbox::Mixin
   slug: mixin
 version: "*"
+checksum: UpJhnYEhowbQA2OgPD0fuw==

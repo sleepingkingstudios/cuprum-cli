@@ -6,3 +6,4 @@ short_description: Pattern matching a valid integer input.
 value: "/\\A-?\\d+([\\d_,]+\\d)?\\z/"
 data_path: cuprum/cli/dependencies/standard-io/helpers/integer-pattern
 version: "*"
+checksum: 1t7M/J4vIF8axE/o28y6rQ==

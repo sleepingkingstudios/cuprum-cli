@@ -19,13 +19,11 @@ constants:
   path: cuprum/cli/files/templates/basic-template
   slug: basic-template
   inherited: false
+defined_classes:
 - name: FileTemplate
-  path: cuprum/cli/files/templates/file-template
   slug: file-template
-  inherited: false
 - name: StringTemplate
-  path: cuprum/cli/files/templates/string-template
   slug: string-template
-  inherited: false
 data_path: cuprum/cli/files/templates
 version: "*"
+checksum: 8zEDn53s6/Bgd+y1eWmALA==

@@ -13,16 +13,13 @@ files:
 - lib/cuprum/cli/files/create_file.rb
 parent_path: cuprum/cli
 short_description: Namespace for shared functionality for manipulating files.
-constants:
-- name: Template
-  path: cuprum/cli/files/template
-  slug: template
-  inherited: false
 defined_classes:
 - name: CreateFile
   slug: create-file
 - name: Generator
   slug: generator
+- name: Template
+  slug: template
 defined_modules:
 - name: Engines
   slug: engines
@@ -34,3 +31,4 @@ defined_modules:
   slug: templates
 data_path: cuprum/cli/files
 version: "*"
+checksum: W7OQ/vvNd9LcFyrKDBSfvQ==

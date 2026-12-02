@@ -49,3 +49,4 @@ returns:
       path: cuprum/cli/dependencies/system-command/captured-output
 short_description: Executes the system command and returns the captured output.
 version: "*"
+checksum: agpTIGKlAMWy3iPG2ht3FQ==

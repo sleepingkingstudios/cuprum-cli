@@ -1,0 +1,46 @@
+---
+name: Cuprum::Cli::Files::Template
+slug: template
+type: class
+files:
+- lib/cuprum/cli/files/template.rb
+parent_path: cuprum/cli/files
+short_description: Data class representing a file generator template.
+instance_attributes:
+- name: engine
+  read: true
+  write: false
+  path: cuprum/cli/files/template/i-engine
+  slug: engine
+  inherited: false
+instance_methods:
+- name: call
+  path: cuprum/cli/files/template/i-call
+  slug: call
+  inherited: false
+- name: initialize
+  path: cuprum/cli/files/template/i-initialize
+  slug: initialize
+  inherited: false
+  constructor: true
+data_path: cuprum/cli/files/template
+included_modules:
+- name: Cuprum::Processing
+  slug: processing
+- name: Cuprum::ResultHelpers
+  slug: result-helpers
+- name: Cuprum::Steps
+  slug: steps
+constructor: true
+direct_subclasses:
+- name: Cuprum::Cli::Files::Templates::FileTemplate
+  slug: file-template
+  path: cuprum/cli/files/templates/file-template
+- name: Cuprum::Cli::Files::Templates::StringTemplate
+  slug: string-template
+  path: cuprum/cli/files/templates/string-template
+inherited_classes:
+- name: Data
+  slug: data
+version: "*"
+checksum: pvHKYi6TFx+eBp5us2TqCA==

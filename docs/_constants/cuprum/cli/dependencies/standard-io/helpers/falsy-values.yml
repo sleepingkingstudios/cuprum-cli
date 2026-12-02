@@ -6,3 +6,4 @@ short_description: String input values that will be mapped to a boolean false.
 value: Set.new(%w[f false n no]).freeze
 data_path: cuprum/cli/dependencies/standard-io/helpers/falsy-values
 version: "*"
+checksum: 3lIY/PCQrF8rHxQ9+pPB9A==

@@ -1,0 +1,46 @@
+---
+name: Cuprum::Cli::Files::Templates::StringTemplate
+slug: string-template
+type: class
+files:
+- lib/cuprum/cli/files/templates/string_template.rb
+parent_path: cuprum/cli/files/templates
+short_description: Data class representing a string literal template.
+class_methods:
+- name: build
+  path: cuprum/cli/files/templates/string-template/c-build
+  slug: build
+  inherited: false
+instance_attributes:
+- name: engine
+  read: true
+  write: false
+  path: cuprum/cli/files/template/i-engine
+  slug: engine
+  inherited: true
+- name: raw_template
+  read: true
+  write: false
+  path: cuprum/cli/files/templates/string-template/i-raw-template
+  slug: raw-template
+  inherited: false
+instance_methods:
+- name: call
+  path: cuprum/cli/files/template/i-call
+  slug: call
+  inherited: true
+- name: initialize
+  path: cuprum/cli/files/template/i-initialize
+  slug: initialize
+  inherited: true
+  constructor: true
+data_path: cuprum/cli/files/templates/string-template
+constructor: true
+inherited_classes:
+- name: Cuprum::Cli::Files::Template
+  slug: template
+  path: cuprum/cli/files/template
+- name: Data
+  slug: data
+version: "*"
+checksum: 2jXNyHbNfYxrda7uLx783g==

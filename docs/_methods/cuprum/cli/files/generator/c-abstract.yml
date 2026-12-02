@@ -7,3 +7,4 @@ constructor: false
 data_path: cuprum/cli/files/generator/c-abstract
 short_description: Marks the generator as abstract.
 version: "*"
+checksum: MvgqMs8mlK8EB0wlFSw7nQ==

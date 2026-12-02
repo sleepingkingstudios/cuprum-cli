@@ -20,3 +20,4 @@ returns:
   - name: nil
 short_description: Converts the value to nil.
 version: "*"
+checksum: "+Z/vIjBsfiJrRya5N2faHg=="

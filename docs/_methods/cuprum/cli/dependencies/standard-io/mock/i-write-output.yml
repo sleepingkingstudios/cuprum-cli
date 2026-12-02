@@ -27,3 +27,4 @@ returns:
   - name: nil
 short_description: Writes the given message to the output stream.
 version: "*"
+checksum: iNSPYGd9RN2xKE/PfxFbaQ==

@@ -1,0 +1,16 @@
+---
+name: Cuprum::Cli::Files::Templates::FileTemplate.build
+parent_path: cuprum/cli/files/templates/file-template
+signature: build(file_path)
+slug: build
+constructor: false
+data_path: cuprum/cli/files/templates/file-template/c-build
+params:
+- description: |-
+    the path to the file containing the raw
+    template String.
+  name: file_path
+  type:
+  - name: String
+version: "*"
+checksum: e3TEPVFRGA9yS0ITr2IU1w==

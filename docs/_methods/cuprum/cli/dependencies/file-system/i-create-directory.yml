@@ -26,3 +26,4 @@ returns:
   - name: String
 short_description: Creates a directory at the requested path.
 version: "*"
+checksum: JRCDu4cudfbP2spW3j6C3g==

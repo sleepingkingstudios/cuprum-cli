@@ -18,3 +18,4 @@ returns:
   - name: String
 short_description: Removes the file at the requested path.
 version: "*"
+checksum: rPE2c8OWLUEVxLJTMcIhmw==

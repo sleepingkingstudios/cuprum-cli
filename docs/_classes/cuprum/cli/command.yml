@@ -100,3 +100,4 @@ inherited_classes:
 - name: Cuprum::Command
   slug: command
 version: "*"
+checksum: "+5Siwg1uQHY2iirCGWAovw=="

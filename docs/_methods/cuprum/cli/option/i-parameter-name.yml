@@ -11,3 +11,4 @@ returns:
   - name: Object
 short_description: Returns the value of attribute parameter_name
 version: "*"
+checksum: md50c+2u3RPvTehx5r6Vfg==

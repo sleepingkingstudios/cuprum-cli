@@ -6,3 +6,4 @@ short_description: Short string used to identify the type of error.
 value: "'cuprum.cli.files.errors.generator_error'"
 data_path: cuprum/cli/files/errors/generator-error/type
 version: "*"
+checksum: fEMHsHiRSP/ohiBfOMbj4Q==

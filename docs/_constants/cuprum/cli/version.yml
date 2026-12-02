@@ -6,3 +6,4 @@ short_description: ''
 value: Version.to_gem_version
 data_path: cuprum/cli/version
 version: "*"
+checksum: Jm5szhbyzWnfTBc/hBUywA==

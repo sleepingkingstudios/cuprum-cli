@@ -17,3 +17,4 @@ defined_classes:
   slug: new-command
 data_path: cuprum/cli/commands/file
 version: "*"
+checksum: jcse28lIT03vPdJ2B0czNw==

@@ -6,3 +6,4 @@ short_description: Short string used to identify the type of error.
 value: "'cuprum.cli.files.errors.template_error'"
 data_path: cuprum/cli/files/errors/template-error/type
 version: "*"
+checksum: Nd+pgTSrhotRX4keMCSFdw==

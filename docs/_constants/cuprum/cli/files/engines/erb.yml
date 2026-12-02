@@ -6,3 +6,4 @@ short_description: Identifier for ERB files.
 value: "'cuprum.cli.files.engines.erb'"
 data_path: cuprum/cli/files/engines/erb
 version: "*"
+checksum: wvNn/eLd1fmVI7teiw2Sag==

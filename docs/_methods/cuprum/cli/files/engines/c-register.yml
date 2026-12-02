@@ -22,3 +22,4 @@ returns:
   - name: void
 short_description: Registers a render command for the specified engine.
 version: "*"
+checksum: vLXm30M5koi+rU1S9r1+Jg==

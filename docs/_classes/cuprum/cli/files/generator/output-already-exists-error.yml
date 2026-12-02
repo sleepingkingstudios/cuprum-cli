@@ -12,3 +12,4 @@ inherited_classes:
 - name: KeyError
   slug: key-error
 version: "*"
+checksum: hnFvcnn4weQiZk7iWZGneQ==

@@ -91,3 +91,4 @@ inherited_classes:
   slug: file-system
   path: cuprum/cli/dependencies/file-system
 version: "*"
+checksum: gPLqIDh6k5AsAqOtQIPwDg==
