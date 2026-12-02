@@ -1,8 +1,7 @@
 # frozen_string_literal: true
 
-load 'sleeping_king_studios/docs/tasks.rb'
-
 require 'cuprum/cli'
+require 'sleeping_king_studios/docs/jekyll'
 
 Cuprum::Cli.initializer.call
 
@@ -39,3 +38,8 @@ registry.register Cuprum::Cli::Commands::Ci::RSpecCommand,
 ################################################################################
 
 registry.register Cuprum::Cli::Commands::File.commands
+
+################################################################################
+# Docs Commands
+################################################################################
+registry.register SleepingKingStudios::Docs::Jekyll.commands

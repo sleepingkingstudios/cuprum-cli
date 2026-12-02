@@ -4,32 +4,23 @@ require 'cuprum/cli/files/template'
 require 'cuprum/cli/files/templates'
 
 module Cuprum::Cli::Files::Templates
-  # rubocop:disable Metrics/BlockLength
+  FileTemplate = Cuprum::Cli::Files::Template.define(:file_path, :file_system)
 
   # Data class representing a template defined on a file.
-  FileTemplate = Cuprum::Cli::Files::Template.define(:file_path, :file_system) \
-  do
-    class_methods = Module.new do
-      # Converts a raw file path to a template object.
-      #
-      # @param file_path [String] the input file path.
-      #
-      # @return [FileTemplate] the generated template.
-      def build(file_path)
-        engine =
-          case File.extname(file_path)
-          when '.erb' then Cuprum::Cli::Files::Engines::ERB
-          end
+  #
+  # @!attribute [r] file_path
+  #   @return [String] the path to the file containing the raw template String
+  #     used to render the template.
+  class FileTemplate < Cuprum::Cli::Files::Template
+    # @param file_path [String] the path to the file containing the raw
+    #   template String.
+    def self.build(file_path)
+      engine =
+        case File.extname(file_path)
+        when '.erb' then Cuprum::Cli::Files::Engines::ERB
+        end
 
-        new(engine:, file_path:)
-      end
-    end
-    const_set(:ClassMethods, class_methods)
-
-    def self.included(other)
-      super
-
-      other.extend(const_get(:ClassMethods))
+      new(engine:, file_path:)
     end
 
     # @overload initialize(file_path:, engine: nil)
@@ -56,5 +47,4 @@ module Cuprum::Cli::Files::Templates
 
     def template_name = file_path
   end
-  # rubocop:enable Metrics/BlockLength
 end
