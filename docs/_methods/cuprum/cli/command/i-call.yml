@@ -76,3 +76,4 @@ overloads:
     - name: Cuprum::Result
   short_description: Calls the command with the given arguments and options.
 version: "*"
+checksum: S5lnVtdi5ngdFyALkK3JdQ==

@@ -52,3 +52,4 @@ inherited_classes:
 - name: Cuprum::Error
   slug: error
 version: "*"
+checksum: fcJJm4gxsKe8rUWmsjfNkg==

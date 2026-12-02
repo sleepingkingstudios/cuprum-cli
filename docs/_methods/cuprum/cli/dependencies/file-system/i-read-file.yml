@@ -50,3 +50,4 @@ overloads:
     - name: String
   short_description: Reads the contents of the file at the given path.
 version: "*"
+checksum: YyWpG7s1Qm+Uo4TUSpz/8w==

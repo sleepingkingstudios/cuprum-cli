@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+Updated `SleepingKingStudios::Tools` dependency and resolved deprecation errors.
+
 ## 0.2.0
 
 ## Commands

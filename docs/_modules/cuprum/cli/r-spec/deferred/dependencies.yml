@@ -12,3 +12,4 @@ defined_modules:
   slug: file-system-examples
 data_path: cuprum/cli/r-spec/deferred/dependencies
 version: "*"
+checksum: 1gLeSYucxLakaMmgzotrmg==

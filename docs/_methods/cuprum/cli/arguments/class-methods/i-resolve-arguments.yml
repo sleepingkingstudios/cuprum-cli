@@ -30,3 +30,4 @@ returns:
   - name: Array
 short_description: Validates the given argument values against the defined class arguments.
 version: "*"
+checksum: 5Y/YdOUxnJx68nXbL1xH9Q==

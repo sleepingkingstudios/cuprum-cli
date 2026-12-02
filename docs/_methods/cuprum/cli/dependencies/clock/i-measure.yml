@@ -7,3 +7,4 @@ constructor: false
 data_path: cuprum/cli/dependencies/clock/i-measure
 short_description: Measures the time elapsed while the block is run.
 version: "*"
+checksum: z2Gy/PaU+yhQ3yPTOu4VTg==

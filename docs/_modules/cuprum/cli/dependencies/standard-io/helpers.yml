@@ -35,3 +35,4 @@ instance_methods:
   inherited: false
 data_path: cuprum/cli/dependencies/standard-io/helpers
 version: "*"
+checksum: s5lh4S8wIfo8r7+V2RuTiQ==

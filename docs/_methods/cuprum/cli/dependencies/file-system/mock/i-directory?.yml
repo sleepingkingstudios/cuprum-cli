@@ -21,3 +21,4 @@ returns:
   - name: 'false'
 short_description: Checks if the requested directory exists.
 version: "*"
+checksum: NGf1fd/+TbuTt1v9utYI2g==

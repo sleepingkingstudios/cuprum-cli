@@ -90,3 +90,4 @@ overloads:
     - name: Hash
   short_description: Defines a variadic argument for the command class.
 version: "*"
+checksum: H6Vv0YoWi0k0FZ2BaGqrNA==

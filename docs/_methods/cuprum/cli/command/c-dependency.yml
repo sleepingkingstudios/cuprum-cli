@@ -11,3 +11,4 @@ raises:
   - name: Cuprum::Cli::Metadata::AbstractCommandError
     path: cuprum/cli/metadata/abstract-command-error
 version: "*"
+checksum: 9yA9Z8IpiovD2islWkM63w==

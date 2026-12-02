@@ -86,3 +86,4 @@ raises:
   - name: ArgumentError
 short_description: Defines an argument for the command class.
 version: "*"
+checksum: bnUa3xUvT/ueezhbuuUvOw==

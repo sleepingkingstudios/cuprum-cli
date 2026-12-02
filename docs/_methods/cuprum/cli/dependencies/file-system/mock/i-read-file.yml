@@ -54,3 +54,4 @@ raises:
   type:
   - name: FileNotFoundError
 version: "*"
+checksum: BYwHZGDYmtKOqwP35mLaxg==

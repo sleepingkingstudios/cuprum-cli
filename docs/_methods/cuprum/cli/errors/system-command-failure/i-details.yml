@@ -7,3 +7,4 @@ constructor: false
 data_path: cuprum/cli/errors/system-command-failure/i-details
 short_description: Returns the value of attribute details.
 version: "*"
+checksum: xoFOnA/gFRB8zap8uVb8Kw==

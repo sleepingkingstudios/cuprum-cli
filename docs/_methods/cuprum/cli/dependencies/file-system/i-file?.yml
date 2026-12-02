@@ -21,3 +21,4 @@ returns:
   - name: 'false'
 short_description: Checks if the requested file exists.
 version: "*"
+checksum: UGN+ttPuBJ+Ogw5KOxEyAA==

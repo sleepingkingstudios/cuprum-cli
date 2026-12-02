@@ -49,3 +49,4 @@ returns:
     - name: nil
 short_description: Spawns a process to run the system command.
 version: "*"
+checksum: CfhYG3qWmhy4nK86+K2Y/g==

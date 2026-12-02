@@ -26,3 +26,4 @@ direct_subclasses:
   slug: registry
   path: cuprum/cli/integrations/thor/registry
 version: "*"
+checksum: ZRS0cqyp39A6snRZeqfJ7A==

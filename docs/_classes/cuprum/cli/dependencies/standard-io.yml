@@ -41,3 +41,4 @@ direct_subclasses:
   slug: mock
   path: cuprum/cli/dependencies/standard-io/mock
 version: "*"
+checksum: mHCzOLI8kzKVlIDLPtWUgg==

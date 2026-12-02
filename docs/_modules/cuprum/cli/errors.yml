@@ -12,3 +12,4 @@ defined_classes:
   slug: system-command-failure
 data_path: cuprum/cli/errors
 version: "*"
+checksum: 8Ly98Mc4LYhN+KMqGx61QQ==

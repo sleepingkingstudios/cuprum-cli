@@ -35,3 +35,4 @@ raises:
   - name: Cuprum::Cli::Options::InvalidOptionError
     path: cuprum/cli/options/invalid-option-error
 version: "*"
+checksum: IJidsoHtqC2pEaf7qqh2MQ==

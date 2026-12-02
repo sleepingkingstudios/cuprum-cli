@@ -31,3 +31,4 @@ defined_classes:
   slug: system-command
 data_path: cuprum/cli/dependencies
 version: "*"
+checksum: A7OFT5eLl7rE5WGOUC0jXg==

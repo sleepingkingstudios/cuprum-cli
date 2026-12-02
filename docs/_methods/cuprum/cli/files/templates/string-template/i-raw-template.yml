@@ -1,0 +1,13 @@
+---
+name: Cuprum::Cli::Files::Templates::StringTemplate#raw_template
+parent_path: cuprum/cli/files/templates/string-template
+signature: raw_template
+slug: raw-template
+constructor: false
+data_path: cuprum/cli/files/templates/string-template/i-raw-template
+returns:
+- description: the base String value used when rendering the template.
+  type:
+  - name: String
+version: "*"
+checksum: tRvNzNNJsEjXwRqPydK4aQ==

@@ -37,3 +37,4 @@ inherited_classes:
   slug: system-command
   path: cuprum/cli/dependencies/system-command
 version: "*"
+checksum: AX7DHqh0ofnoPhEclOIXDA==

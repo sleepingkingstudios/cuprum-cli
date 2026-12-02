@@ -27,3 +27,4 @@ returns:
   - name: nil
 short_description: Writes the given message to the error stream.
 version: "*"
+checksum: TQ04MaLoWXXXg0j5Ua4/4Q==

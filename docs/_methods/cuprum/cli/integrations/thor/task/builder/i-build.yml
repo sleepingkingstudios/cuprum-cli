@@ -14,3 +14,4 @@ returns:
   - name: Class
 short_description: Generates a Thor::Task wrapping the command class.
 version: "*"
+checksum: d7gTuXcmfiY9yDslDJqM1w==

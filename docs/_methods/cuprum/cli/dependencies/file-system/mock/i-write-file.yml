@@ -69,3 +69,4 @@ raises:
   type:
   - name: FileIsADirectoryError
 version: "*"
+checksum: uSQCDi++v9brECnhtyEGsg==

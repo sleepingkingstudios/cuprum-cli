@@ -11,3 +11,4 @@ returns:
   - name: 'true'
 short_description: Ensures that the task exists with a non-zero status code on a failure.
 version: "*"
+checksum: "/N/Id67CTdE/+59YuepNiQ=="

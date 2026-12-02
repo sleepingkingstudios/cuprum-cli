@@ -26,3 +26,4 @@ defined_classes:
   slug: r-spec-each-command
 data_path: cuprum/cli/commands/ci
 version: "*"
+checksum: KZwnUbJFz/1ybyYQUAKlUA==

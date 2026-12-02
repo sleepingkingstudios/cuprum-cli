@@ -12,3 +12,4 @@ defined_classes:
   slug: r-spec-each-command
 data_path: cuprum/cli/integrations/async/commands
 version: "*"
+checksum: hvTGQri0pZSFsZ63fOa2yw==

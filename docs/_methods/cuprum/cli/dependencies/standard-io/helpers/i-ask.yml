@@ -62,3 +62,4 @@ returns:
   - name: nil
 short_description: Requests an input from the input stream.
 version: "*"
+checksum: CPquPYl2mWELsHLt0biLhA==

@@ -11,3 +11,4 @@ returns:
   - name: String
 short_description: Requests a newline-terminated string from the input stream.
 version: "*"
+checksum: DSPNu01MXL1/4nHvcZmChw==

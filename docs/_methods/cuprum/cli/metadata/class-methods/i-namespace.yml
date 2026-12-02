@@ -27,3 +27,4 @@ returns:
   - name: nil
 short_description: The namespace for the command.
 version: "*"
+checksum: 24BywhC2gUp1YqdzewpG0g==

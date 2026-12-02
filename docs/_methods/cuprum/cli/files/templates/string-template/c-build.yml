@@ -1,0 +1,23 @@
+---
+name: Cuprum::Cli::Files::Templates::StringTemplate.build
+parent_path: cuprum/cli/files/templates/string-template
+signature: build(raw_template)
+slug: build
+constructor: false
+data_path: cuprum/cli/files/templates/string-template/c-build
+params:
+- description: |-
+    the base String value used when rendering the
+    template.
+  name: raw_template
+  type:
+  - name: String
+returns:
+- description: |-
+    a StringTemplate
+    instance with the specified raw template and no configured engine.
+  type:
+  - name: Cuprum::Cli::Files::Templates::StringTemplate
+    path: cuprum/cli/files/templates/string-template
+version: "*"
+checksum: crpQ6aMP2mfptr8l30q+Lw==

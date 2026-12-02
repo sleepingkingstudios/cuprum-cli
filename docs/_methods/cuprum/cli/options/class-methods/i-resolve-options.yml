@@ -30,3 +30,4 @@ returns:
   - name: Hash
 short_description: Validates the given option values against the defined class options.
 version: "*"
+checksum: FV4m2lbZweRqyNfw2mZfVg==

@@ -1,0 +1,15 @@
+---
+name: Cuprum::Cli::Files::Templates::FileTemplate#file_path
+parent_path: cuprum/cli/files/templates/file-template
+signature: file_path
+slug: file-path
+constructor: false
+data_path: cuprum/cli/files/templates/file-template/i-file-path
+returns:
+- description: |-
+    the path to the file containing the raw template String
+    used to render the template.
+  type:
+  - name: String
+version: "*"
+checksum: w83Q9ixDj3SC7HcHjXltFg==

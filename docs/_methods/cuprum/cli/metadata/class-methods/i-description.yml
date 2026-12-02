@@ -31,3 +31,4 @@ overloads:
     - name: String
   short_description: Sets the description for the command.
 version: "*"
+checksum: 4aEqzf4tOsGhKEkYLflXQg==

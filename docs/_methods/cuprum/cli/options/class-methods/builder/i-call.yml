@@ -81,3 +81,4 @@ params:
   - name: Hash
 short_description: Defines an option for the command class.
 version: "*"
+checksum: 7C/mpSVclAc1/3ZL2GZp1Q==

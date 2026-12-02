@@ -24,3 +24,4 @@ returns:
   - name: 'false'
 short_description: Checks if the generator matches the given file path and options.
 version: "*"
+checksum: v9ECgPKHhU6M2B4F7qDNlg==
